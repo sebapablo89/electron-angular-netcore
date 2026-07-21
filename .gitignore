@@ -1,0 +1,74 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+.pnpm-debug.log*
+
+# Angular
+dist/
+tmp/
+out-tsc/
+*.tsbuildinfo
+.angular/
+
+# .NET Core
+server/bin/
+server/obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.userosscache
+*.vs/
+.vscode/
+*.sln
+*.sln.ide
+*.sln.docstates
+
+# Electron
+release/
+build/
+dist_electron/
+
+# IDE
+.idea/
+*.iml
+*.swp
+*.swo
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+*.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# Otros
+*.pem
+*.crt
+*.key
+*.pfx
+*.tmp
+*.temp
+
+# Visual Studio
+.vs/
+*.pdb
+*.cache
+*.ilk
+*.obj
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
